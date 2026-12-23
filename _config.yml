@@ -1,0 +1,10 @@
+title: 肉鴿圍棋 · Rogue Baduk
+description: 下棋就是要快樂 · Play for Joy
+url: "https://chinchangyang.github.io"
+baseurl: "/roguebaduk-site"
+lang: zh-Hant
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
